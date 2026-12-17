@@ -6,14 +6,6 @@
 @media(prefers-reduced-motion:reduce){.btn,.btn::before,.btn svg{transition:none!important}}
 
 
-
-
-.mail-pill{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,border-color .25s}
-.mail-pill svg{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
-.mail-pill:hover{transform:translateY(-1.5px);background:#FFF4EF;border-color:rgba(240,83,28,.45);box-shadow:0 16px 34px -16px rgba(240,83,28,.45)}
-.mail-pill:hover svg{transform:translateY(-1px) rotate(-7deg)}
-
-
 /* reactive bold headline */
 .wordmark-wrap{position:relative}
 .hero .wordmark{font-family:'Archivo',var(--display),sans-serif;font-weight:800;letter-spacing:-.01em;word-spacing:normal;font-variation-settings:normal;padding:8px 26px}
