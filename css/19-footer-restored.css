@@ -4,8 +4,7 @@
 .foot .wrap{position:relative;z-index:1}
 .foot-horizon{position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(124,196,255,.45),transparent);z-index:3;pointer-events:none}
 .foot-flabel{position:absolute;top:20px;left:26px;display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(124,196,255,.78);z-index:5}
-.foot-flabel .ff-mark{width:22px;height:22px;background:var(--omFace) center/contain no-repeat;transform-origin:50% 56%;animation:facewink 5.4s ease-in-out infinite}
-@keyframes facewink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.12)}}
+.foot-flabel .ff-mark{width:20px;height:20px;background:var(--omFace) center/contain no-repeat;transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
 .foot-flabel:hover .ff-mark{animation:none;transform:rotate(-10deg) scale(1.12);transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
 .foot-totop{position:absolute;top:24px;right:26px;z-index:6;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .25s,background .25s,color .25s,border-color .25s}
 .foot-totop:hover{background:#fff;color:var(--ink);border-color:#fff;transform:translateY(-3px)}
